@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAFETY TOOLS | SEGURIDAD INDUSTRIAL, DOTACIÓN INDUSTRIAL Y HERRAMIENTAS</title>
+    <style>
+        :root {
+            --primary-yellow: #ffeb3b; 
+            --medium-light-grey: #d1d1d1; 
+            --dark-grey: #1a1a1a;      
+            --primary-green: #25d366;  
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            margin: 0; 
+            background-image: url('image_14.jpg');
+            background-repeat: repeat;
+            background-attachment: fixed;
+            color: #333; 
+        }
+
+        /* --- MENÚ --- */
+        nav {
+            background: var(--dark-grey);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 4px solid var(--primary-yellow);
+            box-sizing: border-box;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-yellow);
+        }
+
+        /* --- SECCIÓN INICIO --- */
+        #inicio {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: rgba(209, 209, 209, 0.95);
+            margin-top: 50px;
+            border-bottom: 8px solid var(--primary-yellow);
+        }
+
+        .logo-grande {
+            height: 220px;
+            width: auto;
+            margin-bottom: 20px;
+        }
+
+        .eslogan-grande {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #000;
+            text-transform: uppercase;
+            max-width: 1000px;
+            padding: 0 20px;
+            line-height: 1.1;
+            letter-spacing: -1px;
+        }
+
+        /* --- CATÁLOGO --- */
+        #catalogo {
+            scroll-margin-top: 100px;
+            padding: 50px 0;
+        }
+
+        .catalog-header { 
+            text-align: center; 
+            padding: 30px; 
+            background: white; 
+            border-radius: 8px;
+            margin: 0 auto 40px; 
+            width: fit-content;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--primary-yellow);
+        }
+
+        .catalog-header h1 {
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            padding: 0 5%;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: ; 
+            padding: 25px;
+            text-align: center;
+            transition: 0.3s;
+            border-bottom: 4px solid transparent;
+            border-radius: 4px;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary-yellow);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .product-image {
+            width: 160px;
+            height: 160px;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+
+        .product-card h3 {
+            text-transform: uppercase;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            height: 2.5em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .whatsapp-btn {
+            background: var(--primary-green);
+            color: white; 
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            display: inline-block;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            transition: 0.3s;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1ebc56;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--dark-grey);
+            color: white;
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .social-links { 
+            display: flex; 
+            justify-content: center; 
+            gap: 40px; 
+            margin: 30px 0;
+        }
+
+        .social-links a { 
+            color: var(--primary-yellow);
+            text-decoration: none; 
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 768px) {
+            .eslogan-grande { font-size: 1.6rem; }
+            .logo-grande { height: 150px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">INICIO</a>
+        <a href="#catalogo">CATÁLOGO</a>
+        <a href="#contacto">CONTACTO</a>
+    </nav>
+
+    <section id="inicio">
+        <img src="LOGO.png" alt="SAFETY TOOLS" class="logo-grande">
+        <div class="eslogan-grande">
+            SEGURIDAD INDUSTRIAL, DOTACIÓN INDUSTRIAL Y HERRAMIENTAS
+        </div>
+    </section>
+
+    <section id="catalogo">
+        <div class="catalog-header">
+            <h1>CATÁLOGO DE PRODUCTOS</h1>
+            <p>SOLICITA TU COTIZACIÓN INMEDIATA POR WHATSAPP</p>
+        </div>
+
+        <div class="catalog-grid">
+            <div class="product-card">
+                <img src="gafas.png" alt="GAFAS" class="product-image">
+                <h3>GAFAS DE SEGURIDAD</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+            
+            <div class="product-card">
+                <img src="chaleco.png" alt="CHALECO" class="product-image">
+                <h3>CHALECO REFLECTIVO</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="botiquin.png" alt="BOTIQUÍN" class="product-image">
+                <h3>BOTIQUÍN TIPO A</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="auditivos.png" alt="AUDITIVOS" class="product-image">
+                <h3>PROTECTORES AUDITIVOS</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="guantes.png" alt="GUANTES" class="product-image">
+                <h3>GUANTES INDUSTRIALES</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="extintor.png" alt="EXTINTOR" class="product-image">
+                <h3>EQUIPOS CONTRA INCENDIOS</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="pantalones.png" alt="PANTALÓN" class="product-image">
+                <h3>PANTALÓN JEAN</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="camisas.png" alt="CAMISA" class="product-image">
+                <h3>CAMISA JEAN</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="botas.png" alt="BOTAS" class="product-image">
+                <h3>BOTAS DE SEGURIDAD</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="casco.png" alt="CASCO" class="product-image">
+                <h3>CASCOS DE SEGURIDAD</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="tornillos.png" alt="TORNILLERÍA" class="product-image">
+                <h3>TORNILLERÍA</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+
+            <div class="product-card">
+                <img src="llaves.png" alt="HERRAMIENTAS" class="product-image">
+                <h3>HERRAMIENTAS</h3>
+                <a href="https://wa.me/573202971496" class="whatsapp-btn">WHATSAPP</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <h3>CONTÁCTANOS</h3>
+        <p>SUMINISTROS DE ALTA CALIDAD CON ENVÍOS INMEDIATOS.</p>
+        <div class="social-links">
+            <a href="https://wa.me/573202971496" target="_blank">WHATSAPP</a>
+            <a href="https://www.tiktok.com/@safetytools83" target="_blank">TIKTOK</a>
+            <a href="https://www.instagram.com/safetytools_s" target="_blank">INSTAGRAM</a>
+            <a href="mailto:gerenciasafetytools@gmail.com">GMAIL</a>
+        </div>
+        <p style="opacity: 0.6; font-size: 0.8rem; margin-top: 20px;">&copy; 2026 SAFETY TOOLS. TODOS LOS DERECHOS RESERVADOS.</p>
+    </footer>
+
+</body>
+</html>
